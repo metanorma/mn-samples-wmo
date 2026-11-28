@@ -6,4 +6,4 @@
 [appendix]
 == Encoding Example for all ice features
 
-In directory “Test”
+In directory "Test"

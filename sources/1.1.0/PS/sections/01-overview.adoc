@@ -25,9 +25,9 @@ The Ice Information product specification is based on the IHO S-100 framework sp
 [[clause-1-3-1]]
 ==== Use of Language
 
-* “Must” indicates a mandatory requirement.
-* “Should” indicates an optional requirement, that is the recommended process to be followed, but is not mandatory.
-* “May” means “allowed to” or “could possibly”, and is not mandatory.
+* "Must" indicates a mandatory requirement.
+* "Should" indicates an optional requirement, that is the recommended process to be followed, but is not mandatory.
+* "May" means "allowed to" or "could possibly", and is not mandatory.
 
 [[clause-1-3-2]]
 [heading=terms and definitions]

@@ -49,7 +49,7 @@ or if .tar.gz compressing algorithm is in use:
 [[clause-9-3-1]]
 ==== Dataset Naming
 
-The data producer are free to choose file name for data set. The ending or postfix must be “\*.gml”.
+The data producer are free to choose file name for data set. The ending or postfix must be "\*.gml".
 
 [example]
 `ek1-20130305-17.gml`

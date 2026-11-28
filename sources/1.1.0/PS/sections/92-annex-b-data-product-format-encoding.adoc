@@ -6,4 +6,4 @@
 [appendix]
 == Data Product format (encoding)
 
-In directory “Schemas”
+In directory "Schemas"
