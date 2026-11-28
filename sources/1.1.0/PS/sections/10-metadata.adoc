@@ -24,13 +24,13 @@ image::p33-img036.png[]
 [%unnumbered,options=header,cols="35,38,24"]
 |===
 |Element Name |Description |Namespace
-|MD_Metadata |root element |gmd
-|fileIdentifier |Id for dataset |gmd
-|language |Product language |gmd
-|characterSet |Used characterset |gmd
-|contact |Contact data |gmd
-|dateStamp |date of publishing |gmd
-|identificationInfo |Specific info about product |gmd
+h|MD_Metadata |root element |gmd
+h|&#8195;&#8195;&#8195;fileIdentifier |Id for dataset |gmd
+h|&#8195;&#8195;&#8195;language |Product language |gmd
+h|&#8195;&#8195;&#8195;characterSet |Used characterset |gmd
+h|&#8195;&#8195;&#8195;contact |Contact data |gmd
+h|&#8195;&#8195;&#8195;dateStamp |date of publishing |gmd
+h|&#8195;&#8195;&#8195;identificationInfo |Specific info about product |gmd
 |===
 
 [source%unnumbered,xml]
@@ -54,8 +54,8 @@ image::p33-img036.png[]
 [%unnumbered,options=header,cols="35,38,24"]
 |===
 |Element Name |Description |Namespace
-|fileIdentifier |Id for dataset |gmd
-|CharacterString |String contained id value |gco
+h|fileIdentifier |Id for dataset |gmd
+h|&#8195;&#8195;&#8195;CharacterString |String contained id value |gco
 |===
 
 [source%unnumbered,xml]
@@ -71,8 +71,8 @@ image::p33-img036.png[]
 [%unnumbered,options=header,cols="35,38,24"]
 |===
 |Element Name |Description |Namespace
-|language |Language of dataset |gmd
-|LanguageCode |Code for language |gmd
+h|language |Language of dataset |gmd
+h|&#8195;&#8195;&#8195;LanguageCode |Code for language |gmd
 |===
 
 LanguageCode element contains two attributes:
@@ -94,8 +94,8 @@ codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.xml#La
 [%unnumbered,options=header,cols="34,37,24"]
 |===
 |Element Name |Description |Namespace
-|characterSet |characterSet of dataset |gmd
-|MD_CharacterSetCode |Code for characterSet |gmd
+h|characterSet |characterSet of dataset |gmd
+h|&#8195;&#8195;&#8195;MD_CharacterSetCode |Code for characterSet |gmd
 |===
 
 MD_CharacterSetCode element contains two attributes:
@@ -117,40 +117,40 @@ codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.xml#MD
 [%unnumbered,options=header,cols="40,43,24"]
 |===
 |Element Name |Description |Namespace
-|contact |Contact for questions to dataset |gmd
-|CI_ResponsibleParty |ISO Element for contact data |gmd
-|individualName |Name of responsible person |gmd
-|CharacterString |individualName value (text) |gco
-|organisationName |Name of responsible organisation |gmd
-|CharacterString |organisationName value (text) |gco
-|contactInfo |Contact information |gmd
-|CI_Contact |ISO Element for contact information |gmd
-|phone |phone |gmd
-|CI_Telephone | |gmd
-|voice | |gmd
-|CharacterString |Voice telephone value (text) |gco
-|facsimile | |gmd
-|CharacterString |Fax number value (text) |gco
-|address | |gmd
-|CI_Address | |gmd
-|deliveryPoint | |gmd
-|CharacterString |Postal Address (street, house number) |gco
-|city | |gmd
-|CharacterString |City name value (text) |gco
-|administrativeArea | |gmd
-|CharacterString |Administrative Area name value (text) |gco
-|postalCode | |gmd
-|CharacterString | |gco
-|electronicMailAddress | |gmd
-|CharacterString |Email value (text) |gco
-|role | |gmd
-|CI_RoleCode | |gmd
+h|contact |Contact for questions to dataset |gmd
+h|&#8195;CI_ResponsibleParty |ISO Element for contact data |gmd
+h|&#8195;&#8195;individualName |Name of responsible person |gmd
+h|&#8195;&#8195;&#8195;CharacterString |individualName value (text) |gco
+h|&#8195;&#8195;organisationName |Name of responsible organisation |gmd
+h|&#8195;&#8195;&#8195;CharacterString |organisationName value (text) |gco
+h|&#8195;&#8195;contactInfo |Contact information |gmd
+h|&#8195;&#8195;&#8195;CI_Contact |ISO Element for contact information |gmd
+h|&#8195;&#8195;&#8195;&#8195;phone |phone |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;CI_Telephone | |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;voice | |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;CharacterString |Voice telephone value (text) |gco
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;facsimile | |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;CharacterString |Fax number value (text) |gco
+h|&#8195;&#8195;&#8195;&#8195;address | |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;CI_Address | |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;deliveryPoint | |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;CharacterString |Postal Address (street, house number) |gco
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;city | |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;CharacterString |City name value (text) |gco
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;administrativeArea | |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;CharacterString |Administrative Area name value (text) |gco
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;postalCode | |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;CharacterString | |gco
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;electronicMailAddress | |gmd
+h|&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;CharacterString |Email value (text) |gco
+h|&#8195;&#8195;role | |gmd
+h|&#8195;&#8195;&#8195;CI_RoleCode | |gmd
 |===
 
 CI_RoleCode element contains two attributes
 
-* codeList:: Link to the list containing the codes for roles
-* codeListValue:: value from the list defining the used roles
+* codeList: Link to the list containing the codes for roles
+* codeListValue: value from the list defining the used roles
 
 [source%unnumbered,xml]
 ----
@@ -207,8 +207,8 @@ ode" codeListValue="originator">originator</gmd:CI_RoleCode>
 [%unnumbered,options=header,cols="35,38,24"]
 |===
 |Element Name |Description |Namespace
-|dataStamp |Date Stamp |gmd
-|Date |Formatted String (yyyy-MM-dd) |gco
+h|dataStamp |Date Stamp |gmd
+h|&#8195;&#8195;&#8195;Date |Formatted String (yyyy-MM-dd) |gco
 |===
 
 The dateStamp should be used for the publication date (just day using gco:date or including the time using gco:datetime). The date and time where the ice chart is considered valid should be given in identificationinfo (see 10.1.1.6). Classic operational ice charts should have a time stamp within the temporal extent given in identificationinfo, a dateStamp preceding the temporal extent denotes a prognosis chart, a dateStamp that is more recent then the temporal extent denotes an historic reanalysis or a climatological chart.
@@ -226,44 +226,44 @@ The dateStamp should be used for the publication date (just day using gco:date o
 [%unnumbered,options=header,cols="35,22,24"]
 |===
 |Element Name |Description |Namespace
-| identificationInfo | |gmd
-| MD_DataIdentification | |
-| citation | |
-| CI_Citation | |
-| title | |
-|CharacterString | | gco
-| date | |
-| CI_Date | |
-| date | |
-|Date | | gco
-|dateType | |
-| CI_DateTypeCode | |
-|abstract | |
-|CharacterString | | gco
-| language | |
-| LanguageCode | |
-| characterSet | |
-| MD_CharacterSetCode | |
-|topicCategory | |
-| MD_TopicCategoryCode | |
-|extent | |
-|EX_Extent | |
-|geographicElement | |
-|EX_GeographicBoundingBox | |
-|westBoundLongitude | |
-|Decimal | |gco
-| eastBoundLongitude | |
-|Decimal | |gco
-|southBoundLatitude | |
-|Decimal | |gco
-|northBoundLatitude | |gmd
-|Decimal | |gco
-|temporalElement | |gmd
-|EX_TemporalExtent | |gmd
-|extent | |gmd
-|TimePeriod | |gml
-|beginPosition | |gml
-|endPosition | |gml
+h| identificationInfo | |gmd
+h| &#8195;MD_DataIdentification | |
+h| &#8195;&#8195;citation | |
+h| &#8195;&#8195;&#8195;CI_Citation | |
+h| &#8195;&#8195;&#8195;&#8195;title | |
+h| &#8195;&#8195;&#8195;&#8195;&#8195;CharacterString | | gco
+h| &#8195;&#8195;&#8195;&#8195;date | |
+h| &#8195;&#8195;&#8195;&#8195;&#8195;CI_Date | |
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;date | |
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;Date | | gco
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;dateType | |
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;CI_DateTypeCode | |
+h| &#8195;&#8195;abstract | |
+h| &#8195;&#8195;&#8195;CharacterString | | gco
+h| &#8195;&#8195;language | |
+h| &#8195;&#8195;&#8195;LanguageCode | |
+h| &#8195;&#8195;characterSet | |
+h| &#8195;&#8195;&#8195;MD_CharacterSetCode | |
+h| &#8195;&#8195;topicCategory | |
+h| &#8195;&#8195;&#8195;MD_TopicCategoryCode | |
+h| &#8195;&#8195;extent | |
+h| &#8195;&#8195;&#8195;EX_Extent | |
+h| &#8195;&#8195;&#8195;&#8195;geographicElement | |
+h| &#8195;&#8195;&#8195;&#8195;&#8195;EX_GeographicBoundingBox | |
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;westBoundLongitude | |
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;Decimal | |gco
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;eastBoundLongitude | |
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;Decimal | |gco
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;southBoundLatitude | |
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;Decimal | |gco
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;northBoundLatitude | |gmd
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;Decimal | |gco
+h| &#8195;&#8195;&#8195;&#8195;temporalElement | |gmd
+h| &#8195;&#8195;&#8195;&#8195;&#8195;EX_TemporalExtent | |gmd
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;extent | |gmd
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;TimePeriod | |gml
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;beginPosition | |gml
+h| &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;endPosition | |gml
 |===
 
 [source%unnumbered,xml]
