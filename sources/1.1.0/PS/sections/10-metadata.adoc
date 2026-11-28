@@ -16,6 +16,7 @@ Catalogue
 
 For the description of ice data following metadata are necessary:
 
+[%unnumbered]
 image::p33-img036.png[]
 
 [%unnumbered,options=header,cols="35,38,24"]
