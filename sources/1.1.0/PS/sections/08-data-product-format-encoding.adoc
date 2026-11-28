@@ -35,7 +35,7 @@ Below there are three examples of the encoding of various ice features using dif
 [[clause-8-3-1]]
 ==== Polygon Feature
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <ice:IceFeatureMember>
  <ice:brgare gml:id="brgare.1">
@@ -67,7 +67,7 @@ Below there are three examples of the encoding of various ice features using dif
 [[clause-8-3-2]]
 ==== LineString Feature
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <ice:IceFeatureMember>
   <ice:i_fral gml:id="i_fral.1">
@@ -86,7 +86,7 @@ Below there are three examples of the encoding of various ice features using dif
 [[clause-8-3-3]]
 ==== Point Feature
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <ice:IceFeatureMember>
   <ice:icecom gml:id="icecom.1">

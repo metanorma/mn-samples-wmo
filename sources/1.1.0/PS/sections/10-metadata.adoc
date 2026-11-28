@@ -18,7 +18,7 @@ There are two kinds of metadata to prepare:
 
 For the description of ice data following metadata are necessary:
 
-[%header,cols="35,38,24"]
+[%unnumbered,options=header,cols="35,38,24"]
 |===
 |Element Name |Description |Namespace
 |MD_Metadata |root element |gmd
@@ -30,7 +30,7 @@ For the description of ice data following metadata are necessary:
 |identificationInfo |Specific info about product |gmd
 |===
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <?xml version="1.0" encoding="UTF-8"?>
 <gmd:MD_Metadata xmlns:gmd="http://www.isotc211.org/2005/gmd"
@@ -48,14 +48,14 @@ For the description of ice data following metadata are necessary:
 [[clause-10-1-1-1]]
 ===== fileIdentifier
 
-[%header,cols="35,38,24"]
+[%unnumbered,options=header,cols="35,38,24"]
 |===
 |Element Name |Description |Namespace
 |fileIdentifier |Id for dataset |gmd
 |CharacterString |String contained id value |gco
 |===
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gmd:fileIdentifier>
     <gco:CharacterString>bsh_ek1-20130114-08</gco:CharacterString>
@@ -65,7 +65,7 @@ For the description of ice data following metadata are necessary:
 [[clause-10-1-1-2]]
 ===== language
 
-[%header,cols="35,38,24"]
+[%unnumbered,options=header,cols="35,38,24"]
 |===
 |Element Name |Description |Namespace
 |language |Language of dataset |gmd
@@ -77,10 +77,10 @@ image::p33-img036.png[]
 
 LanguageCode element contains two attributes:
 
-* codeList:      Link to the list containing the codes for languages
-* codeListValue value from the list defining the used language
+* codeList:; Link to the list containing the codes for languages
+* codeListValue:: value from the list defining the used language
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gmd:language>
     <gmd:LanguageCode
@@ -92,7 +92,7 @@ ageCode" codeListValue="eng">English</gmd:LanguageCode>
 [[clause-10-1-1-3]]
 ===== characterSet
 
-[%header,cols="34,37,24"]
+[%unnumbered,options=header,cols="34,37,24"]
 |===
 |Element Name |Description |Namespace
 |characterSet |characterSet of dataset |gmd
@@ -101,10 +101,10 @@ ageCode" codeListValue="eng">English</gmd:LanguageCode>
 
 MD_CharacterSetCode element contains two attributes:
 
-* codeList:       Link to the list containing the codes for character set
-* codeListValue value from the list defining the used character set
+* codeList:: Link to the list containing the codes for character set
+* codeListValue:: value from the list defining the used character set
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gmd:characterSet>
     <gmd:MD_CharacterSetCode
@@ -116,7 +116,7 @@ aracterSetCode" codeListValue="utf8">UTF 8</gmd:MD_CharacterSetCode>
 [[clause-10-1-1-4]]
 ===== contact
 
-[%header,cols="40,43,24"]
+[%unnumbered,options=header,cols="40,43,24"]
 |===
 |Element Name |Description |Namespace
 |contact |Contact for questions to dataset |gmd
@@ -151,10 +151,10 @@ aracterSetCode" codeListValue="utf8">UTF 8</gmd:MD_CharacterSetCode>
 
 CI_RoleCode element contains two attributes
 
-* codeList:     Link to the list containing the codes for roles
-* codeListValue value from the list defining the used roles
+* codeList:: Link to the list containing the codes for roles
+* codeListValue:: value from the list defining the used roles
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gmd:contact>
     <gmd:CI_ResponsibleParty>
@@ -206,7 +206,7 @@ ode" codeListValue="originator">originator</gmd:CI_RoleCode>
 [[clause-10-1-1-5]]
 ===== dateStamp
 
-[%header,cols="35,38,24"]
+[%unnumbered,options=header,cols="35,38,24"]
 |===
 |Element Name |Description |Namespace
 |dataStamp |Date Stamp |gmd
@@ -215,7 +215,7 @@ ode" codeListValue="originator">originator</gmd:CI_RoleCode>
 
 The dateStamp should be used for the publication date (just day using gco:date or including the time using gco:datetime). The date and time where the ice chart is considered valid should be given in identificationinfo (see 10.1.1.6). Classic operational ice charts should have a time stamp within the temporal extent given in identificationinfo, a dateStamp preceding the temporal extent denotes a prognosis chart, a dateStamp that is more recent then the temporal extent denotes an historic reanalysis or a climatological chart.
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gmd:dateStamp>
     <gco:Date>2013-02-25</gco:Date>
@@ -225,7 +225,7 @@ The dateStamp should be used for the publication date (just day using gco:date o
 [[clause-10-1-1-6]]
 ===== identificationInfo
 
-[%header,cols="35,22,24"]
+[%unnumbered,options=header,cols="35,22,24"]
 |===
 |Element Name identificationInfo MD_DataIdentification citation CI_Citation title |Description |Namespace gmd
 |CharacterString date CI_Date date | |gco
@@ -244,7 +244,7 @@ The dateStamp should be used for the publication date (just day using gco:date o
 |endPosition | |gml
 |===
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gmd:identificationInfo>
     <gmd:MD_DataIdentification>

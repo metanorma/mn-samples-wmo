@@ -24,21 +24,21 @@ image::fig-4.png[Exchange Set Structure]
 
 Name of Exchange Set has following structure:
 
-S411_ProducerCode_DatasetNameWithoutEnding
+`S411_ProducerCode_DatasetNameWithoutEnding`
 
-Example: S411_BSH_ek1-20130305-17
+EXAMPLE: `S411_BSH_ek1-20130305-17`
 
 An exchange Set can be a simple data folder, but it is recommended to zip this folder for minimizing file size. In this case name of Exchange Set looks like:
 
-S411_ProducerCode_DatasetNameWithoundEnding.zip
+`S411_ProducerCode_DatasetNameWithoundEnding.zip`
 
-Example: S411_BSH_ek1-20130305-17.zip
+EXAMPLE: `S411_BSH_ek1-20130305-17.zip`
 
 or if .tar.gz compressing algorithm is in use:
 
-S411_ProducerCode_DatasetNameWithoutEnding.tar.gz
+`S411_ProducerCode_DatasetNameWithoutEnding.tar.gz`
 
-Example: S411_BSH_ek1-20130305-17.tar.gz
+EXAMPLE: `S411_BSH_ek1-20130305-17.tar.gz`
 
 [[clause-9-3]]
 === Dataset
@@ -48,7 +48,7 @@ Example: S411_BSH_ek1-20130305-17.tar.gz
 
 The data producer are free to choose file name for data set. The ending or postfix must be “\*.gml”.
 
-Example: ek1-20130305-17.gml
+EXAMPLE: `ek1-20130305-17.gml`
 
 [[clause-9-4]]
 === Support Files
@@ -82,4 +82,4 @@ The portrayal (display instructions) should be a part of system, installed on bo
 
 Name of Exchange Catalogue is
 
-CATALOG.ICE
+`CATALOG.ICE`

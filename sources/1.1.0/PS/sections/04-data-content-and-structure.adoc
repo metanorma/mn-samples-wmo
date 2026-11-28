@@ -8,7 +8,7 @@
 [[clause-4-1]]
 === Introduction
 
-The application schema of ice information product contains 28 feature types with their attributes, enumerations etc. It is based on the ice objects catalogue (Version 5.1) and can also be found in the ICE domain of the IHO Registry. Because of this it is not possible to describe full schema in suitable form in this specification. The full schema can be found as XML Schema File in Annex B – Data Product format (encoding).
+The application schema of ice information product contains 28 feature types with their attributes, enumerations etc. It is based on the ice objects catalogue (Version 5.1) and can also be found in the ICE domain of the IHO Registry. Because of this it is not possible to describe full schema in suitable form in this specification. The full schema can be found as XML Schema File in <<annex-B,style=full%>> (encoding).
 
 [[clause-4-2]]
 === Application Schema
@@ -17,11 +17,12 @@ Picture below shows very simplified structure of ice data structure
 
 [[figure-1]]
 .Ice Data Product – Structure
+[%unnumbered]
 image::fig-1.png[Ice Data Product – Structure]
 
 General GML (XML) representation:
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <?xml version="1.0" encoding="UTF-8"?>
 <ice:IceDataSet xmlns:ice="http://www.iho.int/ice"
@@ -68,16 +69,17 @@ The feature Catalogue for Ice Information contains only geographic features. The
 
 [[figure-2]]
 .Ice App Schema Types
+[%unnumbered]
 image::fig-2.png[Ice App Schema Types]
 
-[%header,cols="19,19,24,11,24"]
+[%unnumbered,options=header,cols="19,19,24,11,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |IceDataSet |Set of ice data |- |IceDataSetType
 |Association |IceFeatureMember |Contains ice feature members |1..* |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,24,11,24"]
+[%unnumbered,options=header,cols="19,19,24,11,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |IceFeatureMember |A member of Ice Features in a Dataset |- |IceFeatureMember Type
@@ -85,7 +87,7 @@ image::fig-2.png[Ice App Schema Types]
 |Association |IceDataSet |Set of ice data |*..1 |IceDataSetType
 |===
 
-[%header,cols="19,19,24,11,24"]
+[%unnumbered,options=header,cols="19,19,24,11,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |IceFeature |Abstract ice feature class |- |IceFeatureType
@@ -120,196 +122,196 @@ image::fig-2.png[Ice App Schema Types]
 |Association |i_grhm |One of choice options: Grounded Hummock |1..1 |i_grhmType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |seaice |Sea Ice, one of IceFeatureMember |- |seaiceType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |lacice |Lake Ice, one of IceFeatureMember |- |laciceType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |brgare |Iceberg Area, one of IceFeatureMember |- |brgareType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icelne |Ice Edge, one of IceFeatureMember |- |icelneType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,23,8,24"]
+[%unnumbered,options=header,cols="19,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |brglne |Iceberg Limit, one of IceFeatureMember |- |brglneType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,23,8,24"]
+[%unnumbered,options=header,cols="19,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |opnlne |Limint of Open Water, one of IceFeatureMember |- |opnlneType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,23,8,24"]
+[%unnumbered,options=header,cols="19,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |lkilne |Limint of All Known Ice, one of IceFeatureMember |- |lkilneType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,23,8,24"]
+[%unnumbered,options=header,cols="19,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |i_ridg |Line of Ice Ridge, one of IceFeatureMember |- |i_ridgType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,23,8,24"]
+[%unnumbered,options=header,cols="19,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |i_lead |Line of Ice Lead, one of IceFeatureMember |- |i_leadType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,23,8,24"]
+[%unnumbered,options=header,cols="19,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |i_fral |Line of Ice Fracture, one of IceFeatureMember |- |i_fralType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,23,8,24"]
+[%unnumbered,options=header,cols="19,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |i_crac |Line of Ice Crack, one of IceFeatureMember |- |i_cracType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,23,8,24"]
+[%unnumbered,options=header,cols="19,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icecom |Ice Compacting, one of IceFeatureMember |- |icecomType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,23,8,24"]
+[%unnumbered,options=header,cols="19,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icelea |Ice Lead, one of IceFeatureMember |- |iceleaType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="19,19,23,8,24"]
+[%unnumbered,options=header,cols="19,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icebrg |Iceberg, one of IceFeatureMember |- |seaiceType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |flobrg |Floeberg, one of IceFeatureMember |- |seaiceType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icethk |Ice Thickness, one of IceFeatureMember |- |icethkType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |iceshr |Ice Shear, one of IceFeatureMember |- |iceshrType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icediv |Ice Divergence, one of IceFeatureMember |- |icedivType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icerdg |Ice Ridge / Hummock, one of IceFeatureMember |- |icerdgType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icekel |Ice Keel / Bummock, one of IceFeatureMember |- |icekelType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icedft |Ice Drift, one of IceFeatureMember |- |icedftType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icefra |Ice Fracture, one of IceFeatureMember |- |icefraType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |icerft |Ice Rafting, one of IceFeatureMember |- |icerftType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="14,19,28,8,24"]
+[%unnumbered,options=header,cols="14,19,28,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |jmdbrr |Jammed Brash Barrier, one of IceFeatureMember |- |jmdbrrType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="20,19,23,8,24"]
+[%unnumbered,options=header,cols="20,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |stgmlt |Stage of melt, one of IceFeatureMember |- |stgmltType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="20,19,23,8,24"]
+[%unnumbered,options=header,cols="20,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |snwcvr |Snow cover, one of IceFeatureMember |- |snwcvrType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="20,19,23,8,24"]
+[%unnumbered,options=header,cols="20,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |strptc |Strips and Patches, one of IceFeatureMember |- |strptcType
 |Association |IceFeatureMember |contains ice feature |1..1 |IceFeatureMemberType
 |===
 
-[%header,cols="20,19,23,8,24"]
+[%unnumbered,options=header,cols="20,19,23,8,24"]
 |===
 |Role Name |Name |Description |Mult. |Data Type
 |Class |i_grhm |Grounded Hummock, one of IceFeatureMember |- |i_grhmType
@@ -322,23 +324,26 @@ image::fig-2.png[Ice App Schema Types]
 [[clause-4-3-2-2-1]]
 ====== IceDataSetType
 
-IceDataSetType is a type of root Element of an ice information data set.
+_IceDataSetType_ is a type of root Element of an ice information data set.
 
 Ice Data Set contains an unlimited number of Ice Feature Members, each Ice Feature Member contains one Ice Feature (seaice, lacice, iceberg, etc.).
 
 // PDF page 16: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p16-img004.png[]
 
 [[clause-4-3-2-3]]
 ===== seaiceType (Sea Ice)
 
 // PDF page 17: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p17-img005.png[]
 
 [[clause-4-3-2-4]]
 ===== laciceType - Lake Ice
 
 // PDF page 18: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p18-img006.png[]
 
 [[clause-4-3-2-5]]
@@ -357,18 +362,23 @@ image::p18-img006.png[]
 ===== lkilneType - Limit of All Known Ice
 
 // PDF page 19: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p19-img007.png[]
 
 // PDF page 19: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p19-img008.png[]
 
 // PDF page 19: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p19-img009.png[]
 
 // PDF page 19: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p19-img010.png[]
 
 // PDF page 19: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p19-img011.png[]
 
 [[clause-4-3-2-10]]
@@ -384,15 +394,19 @@ image::p19-img011.png[]
 ===== i_cracType - Line of Ice Crack
 
 // PDF page 20: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p20-img012.png[]
 
 // PDF page 20: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p20-img013.png[]
 
 // PDF page 20: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p20-img014.png[]
 
 // PDF page 20: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p20-img015.png[]
 
 [[clause-4-3-2-14]]
@@ -408,15 +422,19 @@ image::p20-img015.png[]
 ===== flobrgType – Floeberg
 
 // PDF page 21: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p21-img016.png[]
 
 // PDF page 21: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p21-img017.png[]
 
 // PDF page 21: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p21-img018.png[]
 
 // PDF page 21: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p21-img019.png[]
 
 [[clause-4-3-2-18]]
@@ -432,15 +450,19 @@ image::p21-img019.png[]
 ===== icerdgType – Ice Ridge/Hummock
 
 // PDF page 22: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p22-img020.png[]
 
 // PDF page 22: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p22-img021.png[]
 
 // PDF page 22: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p22-img022.png[]
 
 // PDF page 22: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p22-img023.png[]
 
 [[clause-4-3-2-22]]
@@ -456,15 +478,19 @@ image::p22-img023.png[]
 ===== icerftType – Ice Rafting
 
 // PDF page 23: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p23-img024.png[]
 
 // PDF page 23: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p23-img025.png[]
 
 // PDF page 23: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p23-img026.png[]
 
 // PDF page 23: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p23-img027.png[]
 
 [[clause-4-3-2-26]]
@@ -483,25 +509,30 @@ image::p23-img027.png[]
 ===== i_grhmType – Grounded Hummock
 
 // PDF page 24: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p24-img028.png[]
 
 // PDF page 24: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p24-img029.png[]
 
 // PDF page 24: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p24-img030.png[]
 
 // PDF page 24: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p24-img031.png[]
 
 // PDF page 24: image not tied to a caption (portrayal symbol or similar)
+[%unnumbered]
 image::p24-img032.png[]
 
 [[clause-4-3-3]]
 ==== Feature Types Summary
 
 .Summary of Types
-[%header,cols="15,12,15,24"]
+[%unnumbered,options=header,cols="15,12,15,24"]
 |===
 |Register Dictionary |Index |Alpha code |Name
 |IceFCD |Feature |SEAICE |Sea Ice
@@ -549,11 +580,6 @@ image::p24-img032.png[]
 |IceFCD |Attribute |ICELWD |Ice Lead (or Fracture or Crack) Width
 |IceFCD |Attribute |ICELOC |Ice Location Information
 |IceFCD |Attribute |ICEBSZ |Iceberg Size
-|===
-
-[%header,cols="18,12,9,24"]
-|===
-|Register Dictionary |Index |Alpha code |Name
 |IceFCD |Attribute |ICEDDR |Ice Drift Direction
 |IceFCD |Attribute |ICEDSP |Ice Drift Speed
 |IceFCD |Attribute |ICETCK |Ice Average Thickness
@@ -608,18 +634,19 @@ Ice Information datasets use S-100 Level 3a geometry which supports 0-, 1-, and 
 
 [[figure-3]]
 .Geometric Primitives in Ice Information Product
+[%unnumbered]
 image::fig-3.png[Geometric Primitives in Ice Information Product]
 
 There are three types of geometry: Point, Line String and Polygon. Multi-geometries will be not supported. The standard geometries of GML where redefined for S-411. The reason for this is to reduce file sizes. It is only possible to use “posList” with blanks separated coordinate values, like
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gml:posList>-73.991 40.736 -73.991 40.736</gml:posList>
 ----
 
-For standard GML it would be also possible to use following (DO NOT USE THIS):
+For standard GML it would be also possible to use following (*DO NOT USE THIS*):
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gml:posList>
        <pos>-73.991 40.736</pos>
@@ -633,7 +660,7 @@ All multi-geometries must be splitted into single geometries. Encoding for geome
 
 Point encoding example:
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gml:Point
         <gml:pos>147.291 -42.851</gml:pos>
@@ -642,7 +669,7 @@ Point encoding example:
 
 Line String encoding example:
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gml:LineString>
          <gml:posList>-73.991 40.736 -73.991 40.736</gml:posList>
@@ -651,7 +678,7 @@ Line String encoding example:
 
 Polygon encoding example:
 
-[source,xml]
+[source%unnumbered,xml]
 ----
 <gml:Polygon>
        <gml:exterior>
