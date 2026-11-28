@@ -18,6 +18,9 @@ There are two kinds of metadata to prepare:
 
 For the description of ice data following metadata are necessary:
 
+// PDF page 33: image not tied to a caption (portrayal symbol or similar)
+image::p33-img036.png[]
+
 [%unnumbered,options=header,cols="35,38,24"]
 |===
 |Element Name |Description |Namespace
@@ -71,9 +74,6 @@ For the description of ice data following metadata are necessary:
 |language |Language of dataset |gmd
 |LanguageCode |Code for language |gmd
 |===
-
-// PDF page 33: image not tied to a caption (portrayal symbol or similar)
-image::p33-img036.png[]
 
 LanguageCode element contains two attributes:
 
