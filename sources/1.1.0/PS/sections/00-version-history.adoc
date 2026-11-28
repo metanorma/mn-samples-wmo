@@ -33,3 +33,12 @@
         - whole
       description: Clarifications in the based on ETSI Meeting 2014 and new color for 10/10.
 ----
+
+=== user-css
+
+[source]
+----
+.highlight {
+  background-color: lightgray;
+}
+----

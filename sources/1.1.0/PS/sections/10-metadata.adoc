@@ -60,9 +60,9 @@ image::p33-img036.png[]
 
 [source%unnumbered,xml]
 ----
-<gmd:fileIdentifier>
+<{{{span:highlight[gmd:fileIdentifier]}}}>
     <gco:CharacterString>bsh_ek1-20130114-08</gco:CharacterString>
-</gmd:fileIdentifier>
+</{{{span:highlight[gmd:fileIdentifier]}}}>
 ----
 
 [[clause-10-1-1-2]]
@@ -77,15 +77,14 @@ image::p33-img036.png[]
 
 LanguageCode element contains two attributes:
 
-* codeList:; Link to the list containing the codes for languages
-* codeListValue:: value from the list defining the used language
+* codeList: Link to the list containing the codes for languages
+* codeListValue: value from the list defining the used language
 
 [source%unnumbered,xml]
 ----
 <gmd:language>
     <gmd:LanguageCode
-codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.xml#Langu
-ageCode" codeListValue="eng">English</gmd:LanguageCode>
+codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.xml#LanguageCode" codeListValue="eng">English</gmd:LanguageCode>
 </gmd:language>
 ----
 
@@ -101,15 +100,14 @@ ageCode" codeListValue="eng">English</gmd:LanguageCode>
 
 MD_CharacterSetCode element contains two attributes:
 
-* codeList:: Link to the list containing the codes for character set
-* codeListValue:: value from the list defining the used character set
+* codeList: Link to the list containing the codes for character set
+* codeListValue: value from the list defining the used character set
 
 [source%unnumbered,xml]
 ----
 <gmd:characterSet>
     <gmd:MD_CharacterSetCode
-codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.xml#MD_Ch
-aracterSetCode" codeListValue="utf8">UTF 8</gmd:MD_CharacterSetCode>
+codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.xml#MD_CharacterSetCode" codeListValue="utf8">UTF 8</gmd:MD_CharacterSetCode>
 </gmd:characterSet>
 ----
 
@@ -227,12 +225,36 @@ The dateStamp should be used for the publication date (just day using gco:date o
 
 [%unnumbered,options=header,cols="35,22,24"]
 |===
-|Element Name identificationInfo MD_DataIdentification citation CI_Citation title |Description |Namespace gmd
-|CharacterString date CI_Date date | |gco
-|Date dateType CI_DateTypeCode abstract | |gco
-|CharacterString language LanguageCode characterSet MD_CharacterSetCode topicCategory MD_TopicCategoryCode extent EX_Extent geographicElement EX_GeographicBoundingBox westBoundLongitude | |gco
-|Decimal eastBoundLongitude | |gco
-|Decimal southBoundLatitude | |gco
+|Element Name |Description |Namespace
+| identificationInfo | |gmd
+| MD_DataIdentification | |
+| citation | |
+| CI_Citation | |
+| title | |
+|CharacterString | | gco
+| date | |
+| CI_Date | |
+| date | |
+|Date | | gco
+|dateType | |
+| CI_DateTypeCode | |
+|abstract | |
+|CharacterString | | gco
+| language | |
+| LanguageCode | |
+| characterSet | |
+| MD_CharacterSetCode | |
+|topicCategory | |
+| MD_TopicCategoryCode | |
+|extent | |
+|EX_Extent | |
+|geographicElement | |
+|EX_GeographicBoundingBox | |
+|westBoundLongitude | |
+|Decimal | |gco
+| eastBoundLongitude | |
+|Decimal | |gco
+|southBoundLatitude | |
 |Decimal | |gco
 |northBoundLatitude | |gmd
 |Decimal | |gco
@@ -260,8 +282,7 @@ The dateStamp should be used for the publication date (just day using gco:date o
               </gmd:date>
               <gmd:dateType>
                 <gmd:CI_DateTypeCode
-codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.xml#CI_Da
-teTypeCode" codeListValue="creation">creation</gmd:CI_DateTypeCode>
+codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="creation">creation</gmd:CI_DateTypeCode>
               </gmd:dateType>
             </gmd:CI_Date>
           </gmd:date>
@@ -272,13 +293,11 @@ teTypeCode" codeListValue="creation">creation</gmd:CI_DateTypeCode>
       </gmd:abstract>
       <gmd:language>
         <gmd:LanguageCode
-codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.xml#Langu
-ageCode" codeListValue="eng">English</gmd:LanguageCode>
+codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.xml#LanguageCode" codeListValue="eng">English</gmd:LanguageCode>
       </gmd:language>
       <gmd:characterSet>
         <gmd:MD_CharacterSetCode
-codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.x ml#MD_C
-haracterSetCode" codeListValue="utf8">UTF 8</gmd:MD_CharacterSetCode>
+codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.x ml#MD_CharacterSetCode" codeListValue="utf8">UTF 8</gmd:MD_CharacterSetCode>
       </gmd:characterSet>
       <gmd:topicCategory>
 

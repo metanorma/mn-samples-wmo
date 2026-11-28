@@ -16,9 +16,9 @@ image::p39-img038.png[]
 
 `iceDisplayParameters.xml` contains parameters important for display of ice features:
 
-* String:: `iceclass`
-* Boolean:: `encoverlay`
-* String:: `Display Mode`
+* String: `iceclass`
+* Boolean: `encoverlay`
+* String: `Display Mode`
 
 Depending on the iceclass parameter the right `seaice` or `lacice` rule can be selected. The default is `*_class_III.xsl`
 
@@ -94,30 +94,30 @@ image::p41-img057.png[]
 [[clause-12-2-1-3]]
 ===== IceScientificIcesodDisplayMode
 
-[%unnumbered,options=header,cols="53,14,24"]
+[%unnumbered,options=header,cols="a,a,a,a"]
 |===
-|icesod desc |rgb |color
-|1 Ice Free |150 200 255 | td-style:[background-color: #96c8ff]
-|70 Brash Ice |150 200 255 |td-style:[background-color: #96c8ff]
-|80 No stage of development |150 200 255 |td-style:[background-color: #96c8ff]
-|81 New Ice (<10 cm) |240 210 250 | td-style:[background-color: #f0d2fa]
-|82 Nilas Ice Rind (<10 cm) |255 100 255 | td-style:[background-color: #ff64ff]
-|83 Young Ice (10 to <30 cm) |170 040 240 | td-style:[background-color: #aa28f0]
-|84 Grey Ice (10 to <15 cm) |135 060 215 | td-style:[background-color: #873cd7]
-|85 Grey – White Ice (15 to <30 cm) |220 080 235 | td-style:[background-color: #dc50eb]
-|86 First Year Ice (30 to 200 cm) |255 255 000 | td-style:[background-color: #ffff00]
-|87 Thin First Year Ice (30 to <70 cm) |155 210 000 | td-style:[background-color: #9bd200]
-|88 Thin First Year Ice Stage 1 (30 to <50 cm) |215 250 130 | td-style:[background-color: #d7fa82]
-|89 Thin First Year Ice Stage 2 (50 to <70 cm) |175 250 000 | td-style:[background-color: #affa00]
-|91 Medium First Year Ice (70 to 120 cm) |000 200 020 | td-style:[background-color: #00c814]
-|93 Thick First Year Ice (>120 cm) |000 120 000 | td-style:[background-color: #007800]
-|94 Residual Ice |000 120 000 | td-style:[background-color: #007800]
-|95 Old Ice |180 100 050 | td-style:[background-color: #b46432]
-|96 Second Year Ice |255 120 010 | td-style:[background-color: #ff780a]
-|97 Multi-Year Ice |200 000 000 | td-style:[background-color: #c80000]
-|98 Glacier Ice (Icebergs) |SymbolFill a| [%unnumbered]
+|icesod | desc |rgb |color
+|1 | Ice Free |150 200 255 | td-style:[background-color: #96c8ff]
+|70 | Brash Ice |150 200 255 |td-style:[background-color: #96c8ff]
+|80 | No stage of development |150 200 255 |td-style:[background-color: #96c8ff]
+|81 | New Ice (<10 cm) |240 210 250 | td-style:[background-color: #f0d2fa]
+|82 | Nilas Ice Rind (<10 cm) |255 100 255 | td-style:[background-color: #ff64ff]
+|83 | Young Ice (10 to <30 cm) |170 040 240 | td-style:[background-color: #aa28f0]
+|84 | Grey Ice (10 to <15 cm) |135 060 215 | td-style:[background-color: #873cd7]
+|85 | Grey – White Ice (15 to <30 cm) |220 080 235 | td-style:[background-color: #dc50eb]
+|86 | First Year Ice (30 to 200 cm) |255 255 000 | td-style:[background-color: #ffff00]
+|87 | Thin First Year Ice (30 to <70 cm) |155 210 000 | td-style:[background-color: #9bd200]
+|88 | Thin First Year Ice Stage 1 (30 to <50 cm) |215 250 130 | td-style:[background-color: #d7fa82]
+|89 | Thin First Year Ice Stage 2 (50 to <70 cm) |175 250 000 | td-style:[background-color: #affa00]
+|91 | Medium First Year Ice (70 to 120 cm) |000 200 020 | td-style:[background-color: #00c814]
+|93 | Thick First Year Ice (>120 cm) |000 120 000 | td-style:[background-color: #007800]
+|94 | Residual Ice |000 120 000 | td-style:[background-color: #007800]
+|95 | Old Ice |180 100 050 | td-style:[background-color: #b46432]
+|96 | Second Year Ice |255 120 010 | td-style:[background-color: #ff780a]
+|97 | Multi-Year Ice |200 000 000 | td-style:[background-color: #c80000]
+|98 | Glacier Ice (Icebergs) |SymbolFill a| [%unnumbered]
 image::p42-img059.png[]
-|99 Undetermined/Unknown |SymbolFill a| [%unnumbered]
+|99 | Undetermined/Unknown |SymbolFill a| [%unnumbered]
 image::p42-img061.png[]
 |===
 
