@@ -17,7 +17,6 @@ Picture below shows very simplified structure of ice data structure
 
 [[figure-1]]
 .Ice Data Product – Structure
-[%unnumbered]
 image::fig-1.png[Ice Data Product – Structure]
 
 General GML (XML) representation:
@@ -69,7 +68,6 @@ The feature Catalogue for Ice Information contains only geographic features. The
 
 [[figure-2]]
 .Ice App Schema Types
-[%unnumbered]
 image::fig-2.png[Ice App Schema Types]
 
 [%unnumbered,options=header,cols="19,19,24,11,24"]
@@ -326,11 +324,11 @@ image::fig-2.png[Ice App Schema Types]
 
 _IceDataSetType_ is a type of root Element of an ice information data set.
 
-Ice Data Set contains an unlimited number of Ice Feature Members, each Ice Feature Member contains one Ice Feature (seaice, lacice, iceberg, etc.).
-
 // PDF page 16: image not tied to a caption (portrayal symbol or similar)
 [%unnumbered]
 image::p16-img004.png[]
+
+Ice Data Set contains an unlimited number of Ice Feature Members, each Ice Feature Member contains one Ice Feature (seaice, lacice, iceberg, etc.).
 
 [[clause-4-3-2-3]]
 ===== seaiceType (Sea Ice)
@@ -349,182 +347,156 @@ image::p18-img006.png[]
 [[clause-4-3-2-5]]
 ===== brgareType - Iceberg Area
 
+[%unnumbered]
+image::p19-img007.png[]
+
 [[clause-4-3-2-6]]
 ===== icelneType - Ice Edge
+
+[%unnumbered]
+image::p19-img008.png[]
 
 [[clause-4-3-2-7]]
 ===== brglneType - Iceberg Limit
 
+[%unnumbered]
+image::p19-img009.png[]
+
 [[clause-4-3-2-8]]
 ===== opnlneType - Limit of Open Water
+
+[%unnumbered]
+image::p19-img010.png[]
 
 [[clause-4-3-2-9]]
 ===== lkilneType - Limit of All Known Ice
 
-// PDF page 19: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p19-img007.png[]
-
-// PDF page 19: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p19-img008.png[]
-
-// PDF page 19: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p19-img009.png[]
-
-// PDF page 19: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p19-img010.png[]
-
-// PDF page 19: image not tied to a caption (portrayal symbol or similar)
 [%unnumbered]
 image::p19-img011.png[]
 
 [[clause-4-3-2-10]]
 ===== i_ridgType - Line of Ice Ridge
 
+[%unnumbered]
+image::p20-img012.png[]
+
 [[clause-4-3-2-11]]
 ===== i_leadType - Line of Ice Lead
+
+[%unnumbered]
+image::p20-img013.png[]
 
 [[clause-4-3-2-12]]
 ===== i_fralType - Line of Ice Fracture
 
-[[clause-4-3-2-13]]
-===== i_cracType - Line of Ice Crack
-
-// PDF page 20: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p20-img012.png[]
-
-// PDF page 20: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p20-img013.png[]
-
-// PDF page 20: image not tied to a caption (portrayal symbol or similar)
 [%unnumbered]
 image::p20-img014.png[]
 
-// PDF page 20: image not tied to a caption (portrayal symbol or similar)
+[[clause-4-3-2-13]]
+===== i_cracType - Line of Ice Crack
+
 [%unnumbered]
 image::p20-img015.png[]
 
 [[clause-4-3-2-14]]
 ===== icecomType – Ice Compacting
 
+[%unnumbered]
+image::p21-img016.png[]
+
 [[clause-4-3-2-15]]
 ===== iceleaType – Ice Lead
+
+[%unnumbered]
+image::p21-img017.png[]
 
 [[clause-4-3-2-16]]
 ===== icebrgType – Iceberg
 
-[[clause-4-3-2-17]]
-===== flobrgType – Floeberg
-
-// PDF page 21: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p21-img016.png[]
-
-// PDF page 21: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p21-img017.png[]
-
-// PDF page 21: image not tied to a caption (portrayal symbol or similar)
 [%unnumbered]
 image::p21-img018.png[]
 
-// PDF page 21: image not tied to a caption (portrayal symbol or similar)
+[[clause-4-3-2-17]]
+===== flobrgType – Floeberg
+
 [%unnumbered]
 image::p21-img019.png[]
 
 [[clause-4-3-2-18]]
 ===== icethkType – Ice Thickness
 
+[%unnumbered]
+image::p22-img020.png[]
+
 [[clause-4-3-2-19]]
 ===== iceshrType – Ice Shear
+
+[%unnumbered]
+image::p22-img021.png[]
 
 [[clause-4-3-2-20]]
 ===== icedivType – Ice Divergence
 
-[[clause-4-3-2-21]]
-===== icerdgType – Ice Ridge/Hummock
-
-// PDF page 22: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p22-img020.png[]
-
-// PDF page 22: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p22-img021.png[]
-
-// PDF page 22: image not tied to a caption (portrayal symbol or similar)
 [%unnumbered]
 image::p22-img022.png[]
 
-// PDF page 22: image not tied to a caption (portrayal symbol or similar)
+[[clause-4-3-2-21]]
+===== icerdgType – Ice Ridge/Hummock
+
 [%unnumbered]
 image::p22-img023.png[]
 
 [[clause-4-3-2-22]]
 ===== icekelType – Ice Keel/Bummock
 
+[%unnumbered]
+image::p23-img024.png[]
+
 [[clause-4-3-2-23]]
 ===== icedftType – Ice Drift
+
+[%unnumbered]
+image::p23-img025.png[]
 
 [[clause-4-3-2-24]]
 ===== icefraType – Ice Fracture
 
-[[clause-4-3-2-25]]
-===== icerftType – Ice Rafting
-
-// PDF page 23: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p23-img024.png[]
-
-// PDF page 23: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p23-img025.png[]
-
-// PDF page 23: image not tied to a caption (portrayal symbol or similar)
 [%unnumbered]
 image::p23-img026.png[]
 
-// PDF page 23: image not tied to a caption (portrayal symbol or similar)
+[[clause-4-3-2-25]]
+===== icerftType – Ice Rafting
+
 [%unnumbered]
 image::p23-img027.png[]
 
 [[clause-4-3-2-26]]
 ===== jmdbrrType – Jammed Brash Barrier
 
+[%unnumbered]
+image::p24-img028.png[]
+
 [[clause-4-3-2-27]]
 ===== stgmltType – Stage of Melt
+
+[%unnumbered]
+image::p24-img029.png[]
 
 [[clause-4-3-2-28]]
 ===== snwcvrType – Snow Cover
 
+[%unnumbered]
+image::p24-img030.png[]
+
 [[clause-4-3-2-29]]
 ===== strptcType – Strips and Patches
+
+[%unnumbered]
+image::p24-img031.png[]
 
 [[clause-4-3-2-30]]
 ===== i_grhmType – Grounded Hummock
 
-// PDF page 24: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p24-img028.png[]
-
-// PDF page 24: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p24-img029.png[]
-
-// PDF page 24: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p24-img030.png[]
-
-// PDF page 24: image not tied to a caption (portrayal symbol or similar)
-[%unnumbered]
-image::p24-img031.png[]
-
-// PDF page 24: image not tied to a caption (portrayal symbol or similar)
 [%unnumbered]
 image::p24-img032.png[]
 
@@ -532,7 +504,7 @@ image::p24-img032.png[]
 ==== Feature Types Summary
 
 .Summary of Types
-[%unnumbered,options=header,cols="15,12,15,24"]
+[options=header,cols="15,12,15,24"]
 |===
 |Register Dictionary |Index |Alpha code |Name
 |IceFCD |Feature |SEAICE |Sea Ice
@@ -634,7 +606,6 @@ Ice Information datasets use S-100 Level 3a geometry which supports 0-, 1-, and 
 
 [[figure-3]]
 .Geometric Primitives in Ice Information Product
-[%unnumbered]
 image::fig-3.png[Geometric Primitives in Ice Information Product]
 
 There are three types of geometry: Point, Line String and Polygon. Multi-geometries will be not supported. The standard geometries of GML where redefined for S-411. The reason for this is to reduce file sizes. It is only possible to use “posList” with blanks separated coordinate values, like
