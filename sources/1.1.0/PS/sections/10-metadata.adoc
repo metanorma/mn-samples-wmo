@@ -210,7 +210,7 @@ h|&#8195;&#8195;&#8195;Date |Formatted String (yyyy-MM-dd) |gco
 
 The dateStamp should be used for the publication date (just day using gco:date
 or including the time using gco:datetime). The date and time where the ice
-chart is considered valid should be given in identificationinfo (see 10.1.1.6).
+chart is considered valid should be given in identificationinfo (see <<clause-10-1-1-6>>).
 Classic operational ice charts should have a time stamp within the temporal
 extent given in identificationinfo, a dateStamp preceding the temporal extent
 denotes a prognosis chart, a dateStamp that is more recent then the temporal

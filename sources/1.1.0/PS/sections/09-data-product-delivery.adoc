@@ -68,7 +68,7 @@ describe the files in the exchange catalogue file.
 ===== ISO Metadata File
 
 The metadata for Dataset based on ISO 19139/19115, is also official S-100
-Metadata with mandatory file identifier. ( See Chapter 10)
+Metadata with mandatory file identifier. (See <<clause-10>>)
 
 [[clause-9-4-1-2]]
 ===== Portrayal, Symbology
