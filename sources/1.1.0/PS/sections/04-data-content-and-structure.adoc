@@ -4,7 +4,12 @@
 [[clause-4-1]]
 === Introduction
 
-The application schema of ice information product contains 28 feature types with their attributes, enumerations etc. It is based on the ice objects catalogue (Version 5.1) and can also be found in the ICE domain of the IHO Registry. Because of this it is not possible to describe full schema in suitable form in this specification. The full schema can be found as XML Schema File in <<annex-B,style=full%>> (encoding).
+The application schema of ice information product contains 28 feature types
+with their attributes, enumerations etc. It is based on the ice objects
+catalogue (Version 5.1) and can also be found in the ICE domain of the IHO
+Registry. Because of this it is not possible to describe full schema in
+suitable form in this specification. The full schema can be found as XML Schema
+File in <<annex-B,style=full%>> (encoding).
 
 [[clause-4-2]]
 === Application Schema
@@ -54,7 +59,9 @@ General GML (XML) representation:
 [[clause-4-3-1]]
 ==== Introduction
 
-The feature Catalogue for Ice Information contains only geographic features. The ice features which can be used in ECDIS are fully presented in the ICE domain of the IHO Registry.
+The feature Catalogue for Ice Information contains only geographic features.
+The ice features which can be used in ECDIS are fully presented in the ICE
+domain of the IHO Registry.
 
 [[clause-4-3-2]]
 ==== Application Schema Elements, Named Types
@@ -323,7 +330,8 @@ _IceDataSetType_ is a type of root Element of an ice information data set.
 [%unnumbered]
 image::p16-img004.png[]
 
-Ice Data Set contains an unlimited number of Ice Feature Members, each Ice Feature Member contains one Ice Feature (seaice, lacice, iceberg, etc.).
+Ice Data Set contains an unlimited number of Ice Feature Members, each Ice
+Feature Member contains one Ice Feature (seaice, lacice, iceberg, etc.).
 
 [[clause-4-3-2-3]]
 ===== seaiceType (Sea Ice)
@@ -590,18 +598,23 @@ image::p24-img032.png[]
 [[clause-4-4-1]]
 ==== Introduction
 
-At the moment is only one type of dataset supported. This is GML(XML) encoded ice feature collections.
+At the moment is only one type of dataset supported. This is GML(XML) encoded
+ice feature collections.
 
 [[clause-4-5]]
 === Geometry
 
-Ice Information datasets use S-100 Level 3a geometry which supports 0-, 1-, and 2-dimensional objects (points, line strings, and polygons).
+Ice Information datasets use S-100 Level 3a geometry which supports 0-, 1-, and
+2-dimensional objects (points, line strings, and polygons).
 
 [[figure-3]]
 .Geometric Primitives in Ice Information Product
 image::fig-3.png[Geometric Primitives in Ice Information Product]
 
-There are three types of geometry: Point, Line String and Polygon. Multi-geometries will be not supported. The standard geometries of GML where redefined for S-411. The reason for this is to reduce file sizes. It is only possible to use "posList" with blanks separated coordinate values, like
+There are three types of geometry: Point, Line String and Polygon.
+Multi-geometries will be not supported. The standard geometries of GML where
+redefined for S-411. The reason for this is to reduce file sizes. It is only
+possible to use "posList" with blanks separated coordinate values, like
 
 [source%unnumbered,xml]
 ----
@@ -620,7 +633,8 @@ For standard GML it would be also possible to use following (*DO NOT USE THIS*):
 
 Which means much more chars in the file and growing of file size.
 
-All multi-geometries must be splitted into single geometries. Encoding for geometry is GML:
+All multi-geometries must be splitted into single geometries. Encoding for
+geometry is GML:
 
 Point encoding example:
 

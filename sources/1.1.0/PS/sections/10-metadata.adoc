@@ -6,8 +6,10 @@
 
 There are two kinds of metadata to prepare:
 
-* ISO 19139 Metadata This kind of metadata implementation can be read by broad range of software.
-* S100 Metadata The S100 metadata are for describing the structure of Exchange Catalogue
+* ISO 19139 Metadata This kind of metadata implementation can be read by broad
+range of software.
+* S100 Metadata The S100 metadata are for describing the structure of Exchange
+Catalogue
 
 [[clause-10-1-1]]
 ==== ISO 19139 Metadata
@@ -206,7 +208,13 @@ h|dataStamp |Date Stamp |gmd
 h|&#8195;&#8195;&#8195;Date |Formatted String (yyyy-MM-dd) |gco
 |===
 
-The dateStamp should be used for the publication date (just day using gco:date or including the time using gco:datetime). The date and time where the ice chart is considered valid should be given in identificationinfo (see 10.1.1.6). Classic operational ice charts should have a time stamp within the temporal extent given in identificationinfo, a dateStamp preceding the temporal extent denotes a prognosis chart, a dateStamp that is more recent then the temporal extent denotes an historic reanalysis or a climatological chart.
+The dateStamp should be used for the publication date (just day using gco:date
+or including the time using gco:datetime). The date and time where the ice
+chart is considered valid should be given in identificationinfo (see 10.1.1.6).
+Classic operational ice charts should have a time stamp within the temporal
+extent given in identificationinfo, a dateStamp preceding the temporal extent
+denotes a prognosis chart, a dateStamp that is more recent then the temporal
+extent denotes an historic reanalysis or a climatological chart.
 
 [source%unnumbered,xml]
 ----
@@ -335,4 +343,5 @@ codeList="http://www.isotc211.org/2005/resources/Codelist/ML_gmxCodelists.x ml#M
 [[clause-10-2]]
 === Language
 
-The language used in metadata must be English. Other languages are optional and only as addition to the English version.
+The language used in metadata must be English. Other languages are optional and
+only as addition to the English version.
