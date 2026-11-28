@@ -16,8 +16,8 @@ The application schema of ice information product contains 28 feature types with
 Picture below shows very simplified structure of ice data structure
 
 [[figure-1]]
-.Ice Data Product – Structure
-image::fig-1.png[Ice Data Product – Structure]
+.Ice Data Product -- Structure
+image::fig-1.png[Ice Data Product -- Structure]
 
 General GML (XML) representation:
 
@@ -28,26 +28,26 @@ General GML (XML) representation:
                  xmlns:gml=http://www.opengis.net/gml/3.2>
        <ice:IceFeatureMember>
               <ice:seaice>
-                     <ice:iceact> … </ice:iceact>
+                     <ice:iceact> ... </ice:iceact>
                      .
                      .
-                     <gml:Polygon srsName="..">… </gml:Polygon>
+                     <gml:Polygon srsName="..">... </gml:Polygon>
               </ice:seaice>
        </ice:IceMember>
        <ice:IceMember>
               <ice:i_ridg>
-                     <ice:icerdv> … </ice:icerdv>
+                     <ice:icerdv> ... </ice:icerdv>
                         .
                         .
-                        <gml:LineString srsName="..">… </gml:LineString>
+                        <gml:LineString srsName="..">... </gml:LineString>
                  </ice:i_ridg>
           </ice:IceMember>
           <ice:IceMember>
                  <ice:icebrg>
-                        <ice:icebsz> … </ice:icebsz>
+                        <ice:icebsz> ... </ice:icebsz>
                         .
                         .
-                        <gml:Point srsName="..">… </gml:Point>
+                        <gml:Point srsName="..">... </gml:Point>
                  </ice:icebrg>
           </ice:IceFeatureMember>
 ----
@@ -399,103 +399,103 @@ image::p20-img014.png[]
 image::p20-img015.png[]
 
 [[clause-4-3-2-14]]
-===== icecomType – Ice Compacting
+===== icecomType -- Ice Compacting
 
 [%unnumbered]
 image::p21-img016.png[]
 
 [[clause-4-3-2-15]]
-===== iceleaType – Ice Lead
+===== iceleaType -- Ice Lead
 
 [%unnumbered]
 image::p21-img017.png[]
 
 [[clause-4-3-2-16]]
-===== icebrgType – Iceberg
+===== icebrgType -- Iceberg
 
 [%unnumbered]
 image::p21-img018.png[]
 
 [[clause-4-3-2-17]]
-===== flobrgType – Floeberg
+===== flobrgType -- Floeberg
 
 [%unnumbered]
 image::p21-img019.png[]
 
 [[clause-4-3-2-18]]
-===== icethkType – Ice Thickness
+===== icethkType -- Ice Thickness
 
 [%unnumbered]
 image::p22-img020.png[]
 
 [[clause-4-3-2-19]]
-===== iceshrType – Ice Shear
+===== iceshrType -- Ice Shear
 
 [%unnumbered]
 image::p22-img021.png[]
 
 [[clause-4-3-2-20]]
-===== icedivType – Ice Divergence
+===== icedivType -- Ice Divergence
 
 [%unnumbered]
 image::p22-img022.png[]
 
 [[clause-4-3-2-21]]
-===== icerdgType – Ice Ridge/Hummock
+===== icerdgType -- Ice Ridge/Hummock
 
 [%unnumbered]
 image::p22-img023.png[]
 
 [[clause-4-3-2-22]]
-===== icekelType – Ice Keel/Bummock
+===== icekelType -- Ice Keel/Bummock
 
 [%unnumbered]
 image::p23-img024.png[]
 
 [[clause-4-3-2-23]]
-===== icedftType – Ice Drift
+===== icedftType -- Ice Drift
 
 [%unnumbered]
 image::p23-img025.png[]
 
 [[clause-4-3-2-24]]
-===== icefraType – Ice Fracture
+===== icefraType -- Ice Fracture
 
 [%unnumbered]
 image::p23-img026.png[]
 
 [[clause-4-3-2-25]]
-===== icerftType – Ice Rafting
+===== icerftType -- Ice Rafting
 
 [%unnumbered]
 image::p23-img027.png[]
 
 [[clause-4-3-2-26]]
-===== jmdbrrType – Jammed Brash Barrier
+===== jmdbrrType -- Jammed Brash Barrier
 
 [%unnumbered]
 image::p24-img028.png[]
 
 [[clause-4-3-2-27]]
-===== stgmltType – Stage of Melt
+===== stgmltType -- Stage of Melt
 
 [%unnumbered]
 image::p24-img029.png[]
 
 [[clause-4-3-2-28]]
-===== snwcvrType – Snow Cover
+===== snwcvrType -- Snow Cover
 
 [%unnumbered]
 image::p24-img030.png[]
 
 [[clause-4-3-2-29]]
-===== strptcType – Strips and Patches
+===== strptcType -- Strips and Patches
 
 [%unnumbered]
 image::p24-img031.png[]
 
 [[clause-4-3-2-30]]
-===== i_grhmType – Grounded Hummock
+===== i_grhmType -- Grounded Hummock
 
 [%unnumbered]
 image::p24-img032.png[]
@@ -608,7 +608,7 @@ Ice Information datasets use S-100 Level 3a geometry which supports 0-, 1-, and 
 .Geometric Primitives in Ice Information Product
 image::fig-3.png[Geometric Primitives in Ice Information Product]
 
-There are three types of geometry: Point, Line String and Polygon. Multi-geometries will be not supported. The standard geometries of GML where redefined for S-411. The reason for this is to reduce file sizes. It is only possible to use “posList” with blanks separated coordinate values, like
+There are three types of geometry: Point, Line String and Polygon. Multi-geometries will be not supported. The standard geometries of GML where redefined for S-411. The reason for this is to reduce file sizes. It is only possible to use "posList" with blanks separated coordinate values, like
 
 [source%unnumbered,xml]
 ----

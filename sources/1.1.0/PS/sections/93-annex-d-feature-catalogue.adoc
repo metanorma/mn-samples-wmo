@@ -10,8 +10,8 @@
 Sea Ice is an area at sea that is covered, in whole or in part, with ice.
 
 * *Total Concentration* (ICEACT): ICEACT specifies the total concentration of ice in an area. It represents the ratio expressed in tenths describing the total area of the water surface covered by ice as a fraction of the whole area.
-* *Partial Concentration* (ICEAPC): ICEAPC specifies the partial concentrations of ice in an area. (‘Ca, Cband Cc’).
-* *Ice Stage of Development* (ICESOD): Ice Stage of Development describes the ages and thicknesses of the ice (‘So, Sa, Sb, Sc and Sd’).
+* *Partial Concentration* (ICEAPC): ICEAPC specifies the partial concentrations of ice in an area. ('Ca, Cband Cc').
+* *Ice Stage of Development* (ICESOD): Ice Stage of Development describes the ages and thicknesses of the ice ('So, Sa, Sb, Sc and Sd').
 * *Floe Sizes* (ICEFLZ): Floe Sizes describe the predominate forms of ice floe sizes (Fa, Fb and Fc) corresponding to the ice Stages of Development Sa, Sb and Screspectively.
 * *Concentration of Strips and Patches* (ICESPC): A strip is a long narrow area of floating ice, about 1 kilometre or less in width, usually composed of small fragments detached from the main mass of ice, and run together under the influence of wind, swell or current. If the area of ice becomes more rounded in shape, it is referred to as a patch. ICESPC indicates the concentration in tenths within the area of Strips and Patches.
 * *Level Ice* (ICELVL): ICELVL is an indication as to whether or not the ice has been affected by deformation
@@ -54,8 +54,8 @@ Sea Ice is an area at sea that is covered, in whole or in part, with ice.
 Lake Ice is an area on a lake that is covered, in whole or in part, with ice.
 
 * *Total Concentration* (ICEACT): ICEACT specifies the total concentration of ice in an area. It represents the ratio expressed in tenths describing the total area of the water surface covered by ice as a fraction of the whole area.
-* *Partial Concentration* (ICEAPC): ICEAPC specifies the partial concentrations of ice in an area. (‘Ca, Cband Cc’).
-* *Lake Ice Stage of Development* (ICELSO): Lake Ice Stages of Development describe the ages and thicknesses of lake ice. (‘So, Sa, Sb, Sc and Sd’)
+* *Partial Concentration* (ICEAPC): ICEAPC specifies the partial concentrations of ice in an area. ('Ca, Cband Cc').
+* *Lake Ice Stage of Development* (ICELSO): Lake Ice Stages of Development describe the ages and thicknesses of lake ice. ('So, Sa, Sb, Sc and Sd')
 * *Floe Sizes* (ICEFLZ): Floe Sizes describe the predominate forms of ice floe sizes (Fa, Fb and Fc) corresponding to the ice Stages of Development Sa, Sb and Screspectively.
 * *Concentration of Strips and Patches* (ICESPC): A strip is a long narrow area of floating ice, about 1 kilometre or less in width, usually composed of small fragments detached from the main mass of ice, and run together under the influence of wind, swell or current. If the area of ice becomes more rounded in shape, it is referred to as a patch. ICESPC indicates the concentration in tenths within the area of Strips and Patches.
 * *Level Ice* (ICELVL): ICELVL is an indication as to whether or not the ice has been affected by deformation
@@ -124,7 +124,7 @@ Line of Ice Ridge is a line or wall of broken ice forced up by pressure processe
 
 Line of Ice Lead identifies any passage-way(s) through ice which is (are) navigable by surface vessels.
 
-* *Ice Stage of Development* (ICESOD): Ice Stage of Development describes the ages and thicknesses of the ice (‘So, Sa, Sb, Sc and Sd’).
+* *Ice Stage of Development* (ICESOD): Ice Stage of Development describes the ages and thicknesses of the ice ('So, Sa, Sb, Sc and Sd').
 * *Number of Ice Objects* (IA_OBN): IA_OBN defines the number of ice objects (cracks, leads, fractures, icebergs).
 * *Average Width of Ice Lead (or Fracture or Crack)* (ICEDVW): ICEDVW defines the average width of the lead or fracture or crack
 * *Minimum Width of Ice Lead (or Fracture or Crack)* (IA_DMW): IA_DMW defines the minimum width of the lead or fracture or crack.
@@ -134,7 +134,7 @@ Line of Ice Lead identifies any passage-way(s) through ice which is (are) naviga
 
 Any break or rupture through the ice cover, or through the single floe, resulting from deformation processes. Length may vary from a few meters to a few kilometers.
 
-* *Ice Stage of Development* (ICESOD): Ice Stage of Development describes the ages and thicknesses of the ice (‘So, Sa, Sb, Sc and Sd’).
+* *Ice Stage of Development* (ICESOD): Ice Stage of Development describes the ages and thicknesses of the ice ('So, Sa, Sb, Sc and Sd').
 * *Number of Ice Objects* (IA_OBN): IA_OBN defines the number of ice objects (cracks, leads, fractures, icebergs).
 * *Average Width of Ice Lead (or Fracture or Crack)* (ICEDVW): ICEDVW defines the average width of the lead or fracture or crack
 * *Minimum Width of Ice Lead (or Fracture or Crack)* (IA_DMW): IA_DMW defines the minimum width of the lead or fracture or crack.
@@ -144,7 +144,7 @@ Any break or rupture through the ice cover, or through the single floe, resultin
 
 Line of Ice Crack identifies any ice breakup, but no passage-way(s) for surface vessels.
 
-* *Ice Stage of Development* (ICESOD): Ice Stage of Development describes the ages and thicknesses of the ice (‘So, Sa, Sb, Sc and Sd’).
+* *Ice Stage of Development* (ICESOD): Ice Stage of Development describes the ages and thicknesses of the ice ('So, Sa, Sb, Sc and Sd').
 * *Number of Ice Objects* (IA_OBN): IA_OBN defines the number of ice objects (cracks, leads, fractures, icebergs).
 * *Average Width of Ice Lead (or Fracture or Crack)* (ICEDVW): ICEDVW defines the average width of the lead or fracture or crack
 * *Minimum Width of Ice Lead (or Fracture or Crack)* (IA_DMW): IA_DMW defines the minimum width of the lead or fracture or crack.
@@ -166,7 +166,7 @@ Ice Lead identifies any fracture(s) or passage-way(s) through ice which is (are)
 
 === Iceberg
 
-An Iceberg is a massive piece of ice, greatly varying in shape and showing more than 5 meters above the sea surface which has broken away from a glacier, and which may be afloat or grounded. This Object Class also includes smaller forms of glacial ice, known as “Bergy Bits” and “Growlers”, which are defined by their size Attribute. ICEBRG can indicate the location of a single iceberg or, if the attribute IA_OBN is specified and is greater than 1, multiple icebergs in the vicinity of a point.
+An Iceberg is a massive piece of ice, greatly varying in shape and showing more than 5 meters above the sea surface which has broken away from a glacier, and which may be afloat or grounded. This Object Class also includes smaller forms of glacial ice, known as "Bergy Bits" and "Growlers", which are defined by their size Attribute. ICEBRG can indicate the location of a single iceberg or, if the attribute IA_OBN is specified and is greater than 1, multiple icebergs in the vicinity of a point.
 
 * *Iceberg Size* (ICEBSZ): The "Iceberg Size" categorizes the size of an iceberg.
 * *Ice Drift Speed* (ICEDSP): ICEDSP describes the speed in knots at which an ice mass is traveling.
@@ -213,7 +213,7 @@ An Ice Ridge is a line or wall of broken ice forced up by pressure. A Hummock is
 
 === Ice Keel/Bummock
 
-From a submariner’s point of view, a Keel is a downward projecting ridge on the underside of the ice canopy - the counterpart of a Ridge. A Bummock is the counterpart of a hummock on the underside of the ice canopy.
+From a submariner's point of view, a Keel is a downward projecting ridge on the underside of the ice canopy - the counterpart of a Ridge. A Bummock is the counterpart of a hummock on the underside of the ice canopy.
 
 * *Ice Keel Concentration* (ICEKCN): ICEKCN describes the concentration of ice keels beneath an ice area.
 * *Ice Keel Frequency* (ICEKFQ): ICERFQ indicates the frequency of ice keels in number per nautical mile
@@ -234,7 +234,7 @@ Any break or rupture through the ice pack, or a single floe, resulting from defo
 * *Ice Fracture Type* (ICEFTY): ICEFTY indicates the type of fracture, based upon width.
 * *Ice Location Information* (ICELOC): ICELOC indicates whether the break is at a specific location, or whether there is a presence in the area.
 * *Number of Ice Objects* (IA_OBN): IA_OBN defines the number of ice objects (cracks, leads, fractures, icebergs).
-* *Ice Stage of Development* (ICESOD): Ice Stage of Development describes the ages and thicknesses of the ice (‘So, Sa, Sb, Sc and Sd’).
+* *Ice Stage of Development* (ICESOD): Ice Stage of Development describes the ages and thicknesses of the ice ('So, Sa, Sb, Sc and Sd').
 * *Average Width of Ice Lead (or Fracture or Crack)* (ICEDVW): ICEDVW defines the average width of the lead or fracture or crack
 * *Minimum Width of Ice Lead (or Fracture or Crack)* (IA_DMW): IA_DMW defines the minimum width of the lead or fracture or crack.
 * *Maximum Width of Ice Lead (or Fracture or Crack)* (IA_DXW): IA_DXW defines the maximum width of the lead or fracture or crack.

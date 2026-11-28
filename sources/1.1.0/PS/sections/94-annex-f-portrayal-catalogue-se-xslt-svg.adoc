@@ -6,4 +6,4 @@
 [appendix]
 == Portrayal Catalogue (SE, XSLT + SVG)
 
-In directory “Portrayal”
+In directory "Portrayal"
