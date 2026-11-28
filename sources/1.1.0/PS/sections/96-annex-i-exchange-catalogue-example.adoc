@@ -2,4 +2,5 @@
 [appendix]
 == Exchange Catalogue Example
 
-In directory "Example"; templates for Metadata and Exchange set are also found in directory "software".
+In directory "Example"; templates for Metadata and Exchange set are also found in
+directory "software".

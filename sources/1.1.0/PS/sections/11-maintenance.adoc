@@ -4,4 +4,6 @@
 [[clause-11-1]]
 === Maintenance and Update Frequency
 
-Ice information datasets should be maintained if a new dataset of region and provider is available. There is no updating mechanism necessary, because the datasets itself will not updated. The old one have to be replaced with new one.
+Ice information datasets should be maintained if a new dataset of region and
+provider is available. There is no updating mechanism necessary, because the
+datasets itself will not updated. The old one have to be replaced with new one.
