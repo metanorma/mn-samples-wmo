@@ -13,10 +13,11 @@ This document has been produced by the BSH as part of JCOMM/ETSI in response to 
 The Ice Information product specification is based on the IHO S-100 framework specification, Geography Markup Language (GML) Encoding Standard and the ISO 19100 series of standards. It is a vector product specification that is primarily intended for encoding the extent and nature of Sea Ice for navigational purpose.
 
 [[clause-1-2]]
+[bibliography]
 === References
 
-S-100 IHO Universal Hydrographic Data Model +
-GML OpenGIS® Geography Markup Language (GML) Encoding Standard (Version 3.2.1)
+* [[[S100,IHO S-100]]]
+* [[[GML,OGC 07-036]]]
 
 [[clause-1-3]]
 === Terms, definitions and abbreviations
@@ -29,54 +30,47 @@ GML OpenGIS® Geography Markup Language (GML) Encoding Standard (Version 3.2.1)
 * “May” means “allowed to” or “could possibly”, and is not mandatory.
 
 [[clause-1-3-2]]
+[heading=terms and definitions]
 ==== Terms and Definitions
 
 [[clause-1-3-3]]
 ==== Abbreviation
 
-[cols="19,24"]
-|===
-|CRS |Coordinate Reference System
-|ECDIS |Electronic Chart Display Information System
-|EPSG |European Petroleum Survey Group
-|ENC |Electronic Navigational Chart
-|IHO |International Hydrographic Organization
-|IMO |International Maritime Organization
-|ISO |International Organization for Standardization
-|GML |Geography Markup Language
-|ETSI |Expert Team on Sea Ice
-|===
+CRS:: Coordinate Reference System
+ECDIS:: Electronic Chart Display Information System
+EPSG:: European Petroleum Survey Group
+ENC:: Electronic Navigational Chart
+IHO:: International Hydrographic Organization
+IMO:: International Maritime Organization
+ISO:: International Organization for Standardization
+GML:: Geography Markup Language
+ETSI:: Expert Team on Sea Ice
 
 [[clause-1-4]]
 === General Data Product Description
 
-[cols="27,30,24"]
-|===
-|Title: |Ice Information |
-|Abstract: |Ice information for ship navigation |
-|Content: |Ice features as vector data |
-|Spatial Extent: |Description: |
-| |East Bounding Longitude: |-180
-| |West Bounding Longitude: |180
-| |North Bounding Latitude: |90
-| |South Bounding Latitude: |-90
-|Purpose: |Navigation in ice covered regions |
-|===
+*Title*:: *Ice Information*
+*Abstract*:: *Ice information for ship navigation*
+*Content*:: *Ice features as vector data*
+*Spatial Extent*::
+*Description*:::
+*East Bounding Longitude*::: -180
+*West Bounding Longitude*::: 180
+*North Bounding Latitude*::: 90
+*South Bounding Latitude*::: -90
+*Purpose*:: *Navigation in ice covered regions*
 
 [[clause-1-5]]
 === Data product specification metadata
 
-[cols="31,24"]
-|===
-|Title: |Ice Information Product Specification
-|S-100 Version: |1.0.0
-|S-411 Version: |1.0.0
-|Date: |28.02.2013
-|Language: |English
-|Contact: |Jürgen Holfort (ice@bsh.de)
-|Identifier: |JCOMM S-411
-|Maintenance: |Changes to this product specification are coordinated by ETSI.
-|===
+*Title*:: *Ice Information Product Specification*
+*S-100 Version*:: *1.0.0*
+*S-411 Version*:: *1.0.0*
+*Date*:: *28.02.2013*
+*Language*:: *English*
+*Contact*:: *Jürgen Holfort (ice@bsh.de)*
+*Identifier*:: *JCOMM S-411*
+*Maintenance*:: *Changes to this product specification are coordinated by ETSI.*
 
 [[clause-1-5-1]]
 ==== Product Specification Maintenance
@@ -104,6 +98,6 @@ Clarifications are non-substantive changes to S-10n. Typically, clarifications: 
 [[clause-1-5-1-5]]
 ===== Version Numbers
 
-The associated version control numbering to identify changes (n) to S-10n must be as follows: New Editions denoted as n.0.0 +
-Revisions denoted as n.n.0 +
-Clarifications denoted as n.n.n
+The associated version control numbering to identify changes (n) to S-10n must be as follows: New Editions denoted as *n*.0.0 +
+Revisions denoted as n.*n*.0 +
+Clarifications denoted as n.n.*n*
