@@ -18,7 +18,7 @@
         - whole
 - date:
   - type: updated
-    value: 2013-06-15
+    value: 2014-06-15
   edition: "1.1.0"
   contributor:
   - person:
