@@ -52,28 +52,28 @@ ETSI:: Expert Team on Sea Ice
 [[clause-1-4]]
 === General Data Product Description
 
-*Title*:: *Ice Information*
-*Abstract*:: *Ice information for ship navigation*
-*Content*:: *Ice features as vector data*
-*Spatial Extent*::
-*Description*:::
-*East Bounding Longitude*::: -180
-*West Bounding Longitude*::: 180
-*North Bounding Latitude*::: 90
-*South Bounding Latitude*::: -90
-*Purpose*:: *Navigation in ice covered regions*
+Title:: *Ice Information*
+Abstract:: *Ice information for ship navigation*
+Content:: *Ice features as vector data*
+Spatial Extent::
+Description:::
+East Bounding Longitude:: -180
+West Bounding Longitude:: 180
+North Bounding Latitude:: 90
+South Bounding Latitude:: -90
+Purpose:: *Navigation in ice covered regions*
 
 [[clause-1-5]]
 === Data product specification metadata
 
-*Title*:: *Ice Information Product Specification*
-*S-100 Version*:: *1.0.0*
-*S-411 Version*:: *1.0.0*
-*Date*:: *28.02.2013*
-*Language*:: *English*
-*Contact*:: *Jürgen Holfort (ice@bsh.de)*
-*Identifier*:: *JCOMM S-411*
-*Maintenance*:: *Changes to this product specification are coordinated by ETSI.*
+Title:: *Ice Information Product Specification*
+S-100 Version:: *1.0.0*
+S-411 Version:: *1.0.0*
+Date:: *28.02.2013*
+Language:: *English*
+Contact:: *Jürgen Holfort (ice@bsh.de)*
+Identifier:: *JCOMM S-411*
+Maintenance:: *Changes to this product specification are coordinated by ETSI.*
 
 [[clause-1-5-1]]
 ==== Product Specification Maintenance
@@ -127,6 +127,7 @@ versions
 ===== Version Numbers
 
 The associated version control numbering to identify changes (n) to S-10n must
-be as follows: New Editions denoted as *n*.0.0 +
+be as follows: +
+New Editions denoted as *n*.0.0 +
 Revisions denoted as n.*n*.0 +
 Clarifications denoted as n.n.*n*

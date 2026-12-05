@@ -4,9 +4,9 @@
 [[clause-2-1]]
 === General Scope
 
-*Scope Identification:: JCOMM S-411 dataset
-*Hierarchical Lelvel*:: MD_ScopeCode -005
-*Hierarchical Level Name*:: dataset
-*Extent*:: EX_GeographicExtent -Global coverage of maritime areas. +
+Scope Identification:: JCOMM S-411 dataset
+Hierarchical Level:: MD_ScopeCode -005
+Hierarchical Level Name:: dataset
+Extent:: EX_GeographicExtent -Global coverage of maritime areas. +
 EX_TemporalExtent -Not defined for this product specification. +
 EX_VerticalExtent-Not defined for this product specification.
