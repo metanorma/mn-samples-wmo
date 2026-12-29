@@ -10,6 +10,8 @@
 :committee: jcomm
 :mn-document-class: wmo
 :mn-output-extensions: xml,html,pdf
+// Round cover photo, not full-page: the WMO template loads cover-image.png from this folder by name.
+:presentation-metadata-wmo-cover-image-mode: circle
 :local-cache-only:
 :data-uri-image:
 :imagesdir: images
